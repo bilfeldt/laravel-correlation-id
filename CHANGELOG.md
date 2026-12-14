@@ -2,6 +2,10 @@
 
 All notable changes will be documented in this file
 
+## 1.7.0 - 2026-12-14
+
+- Add PHP 8.6 support
+
 ## 1.6.0 - 2025-03-05
 
 - Add Laravel 13 support
